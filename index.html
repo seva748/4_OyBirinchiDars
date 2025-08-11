@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>document</title>
+</head>
+<body>
+  <h1>10 ta funksiya</h1>
+
+  <script>
+    // 1. sumDouble
+    function sumDouble(a, b) {
+      if (a === b) {
+        return 2 * (a + b);
+      }
+      return a + b;
+    }
+    console.log("sumDouble(2, 2) =>", sumDouble(2, 2));
+
+    // 2. nearHundred
+    function nearHundred(n) {
+      return (Math.abs(100 - n) <= 10 || Math.abs(200 - n) <= 10);
+    }
+    console.log("nearHundred(93) =>", nearHundred(93));
+
+    // 3. posNeg
+    function posNeg(a, b, negative) {
+      if (negative) {
+        return (a < 0 && b < 0);
+      }
+      return (a < 0 && b > 0) || (a > 0 && b < 0);
+    }
+    console.log("posNeg(-4, 5, false) =>", posNeg(-4, 5, false));
+
+    // 4. notString
+    function notString(str) {
+      if (str.startsWith("not")) {
+        return str;
+      }
+      return "not " + str;
+    }
+    console.log("notString('bad') =>", notString("bad"));
+
+    // 5. or35
+    function or35(n) {
+      return (n % 3 === 0 || n % 5 === 0);
+    }
+    console.log("or35(15) =>", or35(15));
+
+    // 6. icyHot
+    function icyHot(temp1, temp2) {
+      return (temp1 < 0 && temp2 > 100) || (temp1 > 100 && temp2 < 0);
+    }
+    console.log("icyHot(-1, 120) =>", icyHot(-1, 120));
+
+    // 7. maxOfThree
+    function maxOfThree(a, b, c) {
+      return Math.max(a, b, c);
+    }
+    console.log("maxOfThree(3, 7, 5) =>", maxOfThree(3, 7, 5));
+
+    // 8. isEven
+    function isEven(n) {
+      return n % 2 === 0;
+    }
+    console.log("isEven(4) =>", isEven(4));
+
+    // 9. greet
+    function greet(name) {
+      return "Salom, " + name + "!";
+    }
+    console.log("greet('Ali') =>", greet("Ali"));
+
+    // 10. multiply
+    function multiply(a, b) {
+      return a * b;
+    }
+    console.log("multiply(3, 4) =>", multiply(3, 4));
+  </script>
+</body>
+</html>
